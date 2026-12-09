@@ -1,0 +1,266 @@
+{
+  "brand": {
+    "name": "ResQChain",
+    "subtitle": "Autonomous Emergency Response & Supply Chain Swarm",
+    "tagline": "When the world breaks, humanity links together.",
+    "skipToContent": "Skip to main content",
+    "safetyBanner": "Stay calm. Help is on the way. Call 112 for immediate emergencies."
+  },
+  "nav": {
+    "overview": "Human Chain Hero",
+    "dashboard": "Mission Control",
+    "swarm": "Agent Swarm",
+    "orders": "Relief Orders",
+    "suppliers": "Supply Hubs",
+    "staySafe": "Stay Safe",
+    "helplines": "Emergency Helplines"
+  },
+  "actions": {
+    "sos": "Emergency SOS / Request Help",
+    "launchMission": "Open Mission Control",
+    "simulateSurge": "Simulate Flood Surge",
+    "refreshWeather": "Poll Live Weather",
+    "markDelivered": "Confirm Delivery",
+    "resetDemo": "Reset Scenario",
+    "submitRequest": "Dispatch Swarm",
+    "cancel": "Cancel",
+    "close": "Close",
+    "mapView": "Live Map",
+    "accessibleList": "Screen-Reader Delivery List",
+    "call112": "Call 112"
+  },
+  "status": {
+    "live": "Live API",
+    "demo": "Demo Mode",
+    "online": "Online",
+    "offline": "Offline Safe Mode",
+    "loading": "Connecting to Chennai relief telemetry...",
+    "emptyOrders": "All community requests are currently calm and fulfilled. You are not alone — use Emergency SOS anytime.",
+    "errorWeather": "Live weather feed paused; using verified regional flood telemetry."
+  },
+  "severity": {
+    "low": "Low",
+    "moderate": "Moderate",
+    "severe": "Severe"
+  },
+  "driverStatus": {
+    "on_duty": "On Duty",
+    "standby": "Standby",
+    "break": "Rest Rotation"
+  },
+  "shelter": {
+    "capacity": "Camp Capacity",
+    "roadCorridor": "Corridor"
+  },
+  "hero": {
+    "badge": "CHENNAI FLOOD CORRIDOR · 6 SPECIALIZED AI AGENTS",
+    "title": "Humanity Links Together Through Every Storm",
+    "description": "Six autonomous AI agents monitor live monsoon weather, track relief vehicles, discover regional supplies, and chart safe routes around flood zones in real time.",
+    "ctaPrimary": "Request Relief Supplies",
+    "ctaSecondary": "Explore Live Swarm",
+    "fallback2d": "Interactive 2D Human Chain Network",
+    "bgAlt": "Night-time orbital Earth view with cyan and emerald emergency relief corridors"
+  },
+  "values": {
+    "noOneAlone": "No one is alone",
+    "speedSaves": "Speed saves lives",
+    "togetherRise": "Together we rise",
+    "humanChainTitle": "The Human Chain",
+    "humanChainSubtitle": "Every delivery is a hand held in the dark.",
+    "roles": {
+      "donors": "Donors",
+      "suppliers": "Regional Suppliers",
+      "drivers": "Relief Drivers",
+      "volunteers": "Volunteers",
+      "families": "Families"
+    }
+  },
+  "metrics": {
+    "activeAlerts": "Active Alerts",
+    "vehiclesOnRoad": "Vehicles on Road",
+    "suppliesDispatched": "Supplies Dispatched",
+    "deliveriesCompleted": "Deliveries Completed",
+    "peopleHelped": "People Helped",
+    "suppliesMoved": "Supplies Moved"
+  },
+  "weather": {
+    "title": "Live Weather & Flood Risk",
+    "rainfall": "Rainfall",
+    "wind": "Wind",
+    "risk": "Flood Risk",
+    "riskLevels": {
+      "low": "Low",
+      "moderate": "Moderate",
+      "high": "Severe",
+      "critical": "Severe"
+    }
+  },
+  "agents": {
+    "title": "Autonomous Multi-Agent Swarm",
+    "subtitle": "Live inter-agent reasoning & coordination",
+    "names": {
+      "orchestrator": "Orchestrator (Gemini)",
+      "weather": "Weather Monitor",
+      "fleet": "Fleet Tracker",
+      "supplier": "Supplier Discovery",
+      "route": "Route Safety",
+      "order": "Order Coordinator"
+    },
+    "states": {
+      "active": "Active",
+      "standby": "Monitoring"
+    }
+  },
+  "orders": {
+    "title": "Orders & Deliveries Timeline",
+    "statuses": {
+      "Requested": "Requested",
+      "Matched": "Matched",
+      "In transit": "In transit",
+      "Delivered": "Delivered"
+    },
+    "categories": {
+      "water": "Water Kits",
+      "food": "Food Packs",
+      "medicine": "Medicine Packs",
+      "blankets": "Thermal Blankets",
+      "fuel": "Generator Fuel (L)"
+    },
+    "urgency": {
+      "normal": "Low",
+      "high": "Moderate",
+      "critical": "Severe"
+    },
+    "eta": "ETA",
+    "risk": "Route Risk",
+    "vehicle": "Vehicle",
+    "supplier": "Supplier",
+    "progress": "Route Progress"
+  },
+  "form": {
+    "title": "Emergency SOS / Request Relief Supplies",
+    "subtitle": "Tell us what your community needs. Our AI swarm will match nearby stock and dispatch the safest vehicle calmly.",
+    "requesterLabel": "Coordinator / Community Name",
+    "requesterPlaceholder": "e.g. Velachery 100ft Bypass Relief Desk",
+    "categoryLabel": "Essential Supply Type",
+    "quantityLabel": "Quantity Needed",
+    "locationLabel": "Delivery Location / Flood Zone",
+    "locationPlaceholder": "e.g. Velachery Bypass Relief Camp, Chennai",
+    "urgencyLabel": "Severity Level",
+    "notesLabel": "Additional Notes (Optional)",
+    "notesPlaceholder": "Medical priority, shelter headcount, landmark...",
+    "quickPresets": "Quick Scenarios",
+    "presetWater": "200 Water Kits · Velachery",
+    "presetMedicine": "80 Medicine Packs · Adyar"
+  },
+  "map": {
+    "title": "Chennai Live Relief Corridor",
+    "legendDanger": "Flood Danger Zone",
+    "legendSupplier": "Supply Hub",
+    "legendVehicle": "Relief Vehicle",
+    "legendRoute": "Safe Corridor"
+  },
+  "helplines": {
+    "title": "India Emergency Helplines",
+    "subtitle": "Verified 24/7 toll-free numbers. Tap any card to call directly.",
+    "floatingButton": "Emergency Helplines",
+    "tapToCall": "Tap to call",
+    "copy": "Copy",
+    "copied": "Copied",
+    "alsoCall": "or {{number}}",
+    "callAria": "Call {{name}} {{number}}",
+    "items": {
+      "erss": {
+        "name": "All-in-One Emergency (ERSS)",
+        "description": "Single national response number for police, fire, rescue, and medical dispatch.",
+        "categoryLabel": "National Priority"
+      },
+      "police": {
+        "name": "Police",
+        "description": "Law enforcement, missing persons, and emergency rescue coordination.",
+        "categoryLabel": "Law & Order"
+      },
+      "fire": {
+        "name": "Fire & Rescue Services",
+        "description": "Structural rescue, trapped residents, electrical fires, and flood extraction.",
+        "categoryLabel": "Fire & Rescue"
+      },
+      "medical": {
+        "name": "Ambulance / Medical Emergency",
+        "description": "24/7 emergency ambulance and maternal/neonatal transport (108 or 102).",
+        "categoryLabel": "Medical"
+      },
+      "women": {
+        "name": "Women Helpline",
+        "description": "Immediate safety support and protection services for women in distress.",
+        "categoryLabel": "Safety Support"
+      },
+      "child": {
+        "name": "Child Helpline",
+        "description": "Protection and emergency rescue for separated or vulnerable children.",
+        "categoryLabel": "Child Care"
+      },
+      "disaster": {
+        "name": "Disaster Management",
+        "description": "District Emergency Operations Centre for flood relief and shelter guidance.",
+        "categoryLabel": "NDMA / SDMA"
+      },
+      "highway": {
+        "name": "Highway Emergency Relief",
+        "description": "National highway trauma, roadblock clearance, and stranded vehicle aid.",
+        "categoryLabel": "Highways"
+      },
+      "cyber": {
+        "name": "Cyber Crime Helpline",
+        "description": "Report disaster relief scams, fake donation links, or financial fraud.",
+        "categoryLabel": "Cyber Safety"
+      }
+    }
+  },
+  "safetyGuide": {
+    "title": "Self-Safety Instructions",
+    "compactTitle": "Flood Safety Quick Check",
+    "calmBanner": "Stay calm. Follow these steps. Help is on the way.",
+    "printPdf": "Print / Save as PDF",
+    "offlineReady": "Offline cached copy ready",
+    "priority": {
+      "critical": "Critical",
+      "important": "Important"
+    },
+    "phases": {
+      "before": "BEFORE a flood",
+      "during": "DURING a flood",
+      "after": "AFTER a flood"
+    },
+    "disclaimer": "General guidance based on NDMA recommendations. In danger, call 112 and follow local authority instructions.",
+    "tips": {
+      "before": {
+        "kit": "Prepare an emergency kit: drinking water, dry food, torch, first-aid box, medicines, power bank, important documents in waterproof bags.",
+        "route": "Know your nearest relief camp and evacuation route. Tell family and friends where you are going.",
+        "phones": "Keep phone numbers handy (112, 1077, 108).",
+        "alerts": "Listen to radio, TV and official alerts. Ignore rumours.",
+        "valuables": "Move valuables, appliances and documents to higher places."
+      },
+      "during": {
+        "higherGround": "Move to higher ground immediately. Do not wait for water to rise.",
+        "noWalkDrive": "Do not walk, swim or drive through floodwater. Fast water can knock you over, and half a metre of water can carry a car away.",
+        "powerLines": "Stay away from electric poles, fallen power lines and wet electrical equipment. Electricity travels through water.",
+        "switchOff": "Switch off electrical and gas appliances and the mains if it is safe.",
+        "useStick": "If you must walk in standing water, use a stick to check the ground for open manholes and ditches. Wear sturdy footwear.",
+        "avoidContact": "Avoid contact with floodwater; it may carry sewage, oil or chemicals.",
+        "drains": "Stay away from drains, gutters, culverts and sewer lines.",
+        "children": "Keep children away from floodwater.",
+        "boiledWater": "Drink only boiled or chlorinated water.",
+        "trapped": "If trapped, go to the highest floor, signal for help and call 112 or 1077."
+      },
+      "after": {
+        "food": "Do not eat food that touched floodwater.",
+        "electrician": "Do not reconnect electricity until a qualified electrician checks it.",
+        "debris": "Watch for broken poles, wires, sharp objects and debris.",
+        "appliances": "Do not use damaged electrical goods until they are checked.",
+        "disinfect": "Clean and disinfect your surroundings. Keep food covered.",
+        "returnSafe": "Return home only when authorities say it is safe."
+      }
+    }
+  }
+}

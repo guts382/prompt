@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function validOrderStatus(status) {
+      return status in ['Requested', 'Matched', 'In transit', 'Delivered'];
+    }
+
+    function validCategory(cat) {
+      return cat in ['water', 'food', 'medicine', 'blankets', 'fuel'];
+    }
+
+    match /dangerZones/{zoneId} {
+      allow read: if true;
+      allow write: if isSignedIn()
+        && request.resource.data.severity in ['moderate', 'high', 'critical']
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 120;
+    }
+
+    match /suppliers/{supplierId} {
+      allow read: if true;
+      allow update: if isSignedIn();
+      allow create, delete: if false;
+    }
+
+    match /vehicles/{vehicleId} {
+      allow read: if true;
+      allow update: if isSignedIn()
+        && request.resource.data.status in ['available', 'en_route', 'delivering', 'offline'];
+      allow create, delete: if false;
+    }
+
+    match /orders/{orderId} {
+      allow read: if true;
+      allow create: if isSignedIn()
+        && validCategory(request.resource.data.category)
+        && validOrderStatus(request.resource.data.status)
+        && request.resource.data.quantity is int
+        && request.resource.data.quantity > 0
+        && request.resource.data.quantity <= 10000
+        && request.resource.data.locationName is string
+        && request.resource.data.locationName.size() >= 2
+        && request.resource.data.locationName.size() <= 160;
+      allow update: if isSignedIn()
+        && validOrderStatus(request.resource.data.status);
+      allow delete: if false;
+    }
+
+    match /swarmLogs/{logId} {
+      allow read: if true;
+      allow create: if isSignedIn()
+        && request.resource.data.summary is string
+        && request.resource.data.summary.size() <= 500;
+      allow update, delete: if false;
+    }
+  }
+}
